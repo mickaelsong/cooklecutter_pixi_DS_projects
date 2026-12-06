@@ -1,0 +1,18 @@
+[workspace]
+authors = ["Mickael Song <113909580+mickaelsong@users.noreply.github.com>"]
+channels = ['conda-forge']
+name = "my-project"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12.*"
+
+[pypi-dependencies]
+pandas = ">=3.1.2, <4"
+numpy = ">=2.5.5, <3"
+scipy = ">=1.18.1, <2"
+seaborn = ">=0.13.2, <0.14"
+matplotlib = ">=3.11.2, <4"
