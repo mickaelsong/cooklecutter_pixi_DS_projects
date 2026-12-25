@@ -1,9 +1,10 @@
 # Cookiecutter Template - Data Science Project (Pixi + Codespaces)
 Template cookiecutter for DS projects using pixi package management 
 
+## Quick Start (Codespaces / VS Code on Ubuntu)
 
-### Quick Pixi Installation in Codespaces
-
+1. Create a blank repository on GitHub **without** a `README.md` (to avoid merge conflicts on the first push).
+2. Install Pixi in the terminal:
 ```bash
 curl -fsSL https://pixi.sh/install.sh | bash
 source ~/.bashrc
